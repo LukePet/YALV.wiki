@@ -27,14 +27,14 @@ We suggest you to create separate appender named **FileXmlAppender** to create l
 
 By default, YALV GUI languade follows your Windows culture automatically. If no appropriate localization was found, then default "en" culture will be used.
 If you want to override culture used by YALV, just specify desired culture code in "Culture" setting in YALV.exe.config file ("ja" for example):
-`xml
+```xml
 <appSettings>
   <add key="Culture" value="ja" />
 </appSettings>
-`
+```
 If you want to enable default behavior, then just clear "Culture" setting and leave it empty:
-`xml
+```xml
 <appSettings>
   <add key="Culture" value="" />
 </appSettings>
-`
+```
