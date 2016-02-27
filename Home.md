@@ -3,7 +3,8 @@
 Log4Net must be setup to write XML content in XmlLayoutSchemaLog4j layout to log files. This configuration normally should be performed just once and it is quite simple. Just a few lines need to be added to your application config file (or log4net config file) to configure it to use this format.
 We suggest you to create separate appender named **FileXmlAppender** to create log files in XmlLayoutSchemaLog4j layout. Your log4net section should look like this:
 
-```<log4net>
+```xml
+<log4net>
     <appender name="FileAppenderXml" type="log4net.Appender.FileAppender">
         <file type="log4net.Util.PatternString" value="sample-log.xml"/>
         <appendToFile value="true"/>        
@@ -19,4 +20,5 @@ We suggest you to create separate appender named **FileXmlAppender** to create l
         <appender-ref ref="FileAppenderXml" />
         <!-- other appenders enabled here -->
     </root>
-</log4net>```
+</log4net>
+```
