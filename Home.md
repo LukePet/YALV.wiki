@@ -26,7 +26,7 @@ We suggest you to create separate appender named **FileXmlAppender** to create l
 ##Overriding GUI language
 
 By default, YALV GUI languade follows your Windows culture automatically. If no appropriate localization was found, then default "en" culture will be used.
-If you want to override culture used by YALV, just specify desired culture code in "Culture" setting in YALV.exe.config file ("ja" for example):
+If you want to override culture used by YALV, just specify desired culture code in "Culture" setting in **YALV.exe.config** file ("ja" for example):
 ```xml
 <appSettings>
   <add key="Culture" value="ja" />
